@@ -176,7 +176,7 @@ export function ContactSection({
                 href="https://wa.me/+201110008687"
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackEvent("Lead", { content_name: "whatsapp", language: locale })}
+                onClick={() => trackEvent("CompleteRegistration", { content_name: "whatsapp", language: locale })}
                 style={{
                   display: "flex",
                   alignItems: "center",

@@ -178,7 +178,7 @@ export function HomePage({ locale }: { locale: Locale }) {
 
       setSent(true);
       setFormState({ name: "", contact: "", msg: "" });
-      trackEvent("Lead", { content_name: "contact_form", language: locale });
+      trackEvent("CompleteRegistration", { content_name: "contact_form", language: locale });
       setTimeout(() => setSent(false), 4000);
     } catch {
       alert(isRtl ? "حدث خطأ أثناء الإرسال" : "Something went wrong");
